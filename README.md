@@ -4,8 +4,7 @@
 
 ## Demo video
 
-<!-- DEMO VIDEO HERE -->
-Demo video link coming soon.
+https://drive.google.com/file/d/1CjJ5TdiCahHOkuJujgkdfaYHS7rAwlcL/view?usp=sharing
 
 ## The problem
 
@@ -58,7 +57,7 @@ All brands, companies, people and figures shown here are fictional.
 ## Team
 
 - **Amaan Rais Shah**: ML and backend
-- **Jan Wittmaack**: concept, UX and design
+- **Jan Wittmaack**: UX and design
 
 ## Context
 
